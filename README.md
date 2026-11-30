@@ -44,14 +44,4 @@ pyinstaller --noconfirm --clean --name GestionInventario --collect-all customtki
 El ejecutable se genera en dist\GestionInventario\GestionInventario.exe (excluido del control de versiones mediante .gitignore).
 
 
-### Cómo pegarlo en GitHub
-1. Entra a tu repositorio en **GitHub** y haz clic en **Add file** > **Create new file**.
-2. Escribe `README.md` como nombre de archivo.
-3. Pega el contenido del bloque anterior, haz clic en **Commit changes...** y confirma el guardado.
-
-<ElicitationsGroup message="Si quieres ajustar algún dato antes de confirmar en GitHub:">
-  <Elicitation label="Poner URL exacta" query="Te paso la URL exacta de mi repositorio de GitHub para dejarla lista en el README."/>
-  <Elicitation label="Ajustar comando uvicorn" query="Te digo el nombre exacto de mi archivo principal de FastAPI para el README."/>
-  <Elicitation label="Revisar requirements.txt" query="¿Cómo creo un requirements.txt limpio para incluir en el repositorio?"/>
-</ElicitationsGroup>
 
